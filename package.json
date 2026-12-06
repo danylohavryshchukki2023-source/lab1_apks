@@ -1,0 +1,21 @@
+{
+  "name": "hello-js",
+  "version": "1.0.0",
+  "description": "Cross-platform Hello World (lab 1, variant 3: JavaScript, npm scripts, Jest)",
+  "main": "src/main.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/main.js",
+    "build": "node scripts/build.js",
+    "test": "jest",
+    "check": "node scripts/check.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Гаврищук Данило Русланович, КІ-408",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
